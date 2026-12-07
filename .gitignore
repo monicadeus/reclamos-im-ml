@@ -1,0 +1,8 @@
+# Datos: no se suben
+*.csv
+*.zip
+# Entorno
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
